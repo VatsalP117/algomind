@@ -6,7 +6,7 @@
 
 - Git.
 - Node.js 20 (frontend Dockerfile); npm with lockfile support.
-- Go 1.24 (`go.mod`, backend Dockerfile).
+- Go 1.26 (`go.mod`, backend Dockerfile).
 - PostgreSQL 15 (Compose image).
 - Docker/Compose if using the provided DB.
 - `migrate` CLI v4-compatible for Makefile/manual migration; the backend container
