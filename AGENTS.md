@@ -39,7 +39,7 @@ npm run typecheck    # Type-check extension source
 | Layer | Frontend | Backend |
 |-------|----------|---------|
 | Framework | Next.js 16, React 19 | Echo v4 |
-| Language | TypeScript | Go 1.24 |
+| Language | TypeScript | Go 1.26 |
 | UI | Tailwind CSS v4, shadcn/ui | - |
 | State | TanStack Query, Zustand | - |
 | Database | - | PostgreSQL, pgx/v5, sqlx |

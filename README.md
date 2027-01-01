@@ -111,7 +111,7 @@ Indexes on `review_states(user_id, next_review_at)` for queue queries and `revie
 
 ## Local Development
 
-**Prerequisites**: Node.js 20, Go 1.24, PostgreSQL 15, golang-migrate CLI.
+**Prerequisites**: Node.js 20, Go 1.26, PostgreSQL 15, golang-migrate CLI.
 
 ```bash
 # Backend

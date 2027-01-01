@@ -27,6 +27,11 @@ func NewServer(cfg *config.Config) *Server {
 
 	e.HTTPErrorHandler = httpErrorHandler
 
+	// The API runs behind a reverse proxy on a private network. Echo ignores
+	// X-Forwarded-For unless an extractor is set, which would put every client
+	// in one rate-limit bucket. Only private-network peers are trusted here.
+	e.IPExtractor = echo.ExtractIPFromXFFHeader()
+
 	e.Use(middleware.RequestID())
 
 	e.Use(middleware.RecoverWithConfig(middleware.RecoverConfig{
