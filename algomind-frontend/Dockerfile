@@ -21,6 +21,12 @@ COPY --from=builder /app/.next/standalone ./
 COPY --from=builder /app/.next/static ./.next/static
 COPY --from=builder /app/public ./public
 
+# Next.js writes its image and page cache here.
+RUN mkdir -p .next/cache && chown -R node:node .next
+
+# Do not run a public web server as root.
+USER node
+
 EXPOSE 3000
 
 ENV PORT=3000

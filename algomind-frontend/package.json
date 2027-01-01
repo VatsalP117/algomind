@@ -9,7 +9,7 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@clerk/nextjs": "^6.36.2",
+    "@clerk/nextjs": "^6.39.12",
     "@dnd-kit/core": "^6.3.1",
     "@dnd-kit/modifiers": "^9.0.0",
     "@dnd-kit/sortable": "^10.0.0",
@@ -41,10 +41,10 @@
     "cmdk": "^1.1.1",
     "iris-analytics": "^2.0.0",
     "lucide-react": "^0.552.0",
-    "next": "16.0.1",
+    "next": "^16.5.3",
     "next-themes": "^0.4.6",
-    "react": "19.2.0",
-    "react-dom": "19.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "react-hook-form": "^7.69.0",
     "react-hot-toast": "^2.6.0",
     "react-markdown": "^10.1.0",
