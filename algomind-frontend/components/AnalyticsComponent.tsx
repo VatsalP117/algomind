@@ -9,7 +9,7 @@ export function AnalyticsComponent() {
     useEffect(() => {
         // Only initialize once on mount
         const analytics = new Iris({
-            host: "https://analytics.algomind.pro",
+            host: "https://app.iris-analytics.site",
             siteId: "algomind",
             autocapture: {
                 pageviews: true,

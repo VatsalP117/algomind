@@ -420,7 +420,7 @@ report is committed. The analyzer is available through `ANALYZE=true`.
 
 ### Analytics
 
-`AnalyticsComponent` starts Iris at `https://analytics.algomind.pro` with site
+`AnalyticsComponent` starts Iris at `https://app.iris-analytics.site` with site
 ID `algomind`, pageviews, Web Vitals, and batch size five. `usePathname` is read
 but unused. There is no consent flow, privacy documentation in the repository,
 user ID attachment, event schema, retention configuration, or failure test.
